@@ -1,4 +1,8 @@
-<?php // Register Custom Tags Taxonomy
+<?php
+
+defined( 'ABSPATH' ) || exit;
+
+// Register Custom Tags Taxonomy
 function simple_testimonials_tags() {
 
 	$labels = array(

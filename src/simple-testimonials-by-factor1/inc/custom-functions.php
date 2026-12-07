@@ -1,4 +1,6 @@
 <?php
+
+defined( 'ABSPATH' ) || exit;
 /*
 * Custom functions
 *
@@ -17,4 +19,4 @@ function simple_testimonials_excerpt($field, $words = 55) {
     $text = wp_trim_words( $text, $excerpt_length, $excerpt_more );
   }
   return apply_filters('the_excerpt', $text);
-}  ?>
+}
