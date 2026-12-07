@@ -1,4 +1,8 @@
-<?php // Register Custom Post Type for Testimonials
+<?php
+
+defined( 'ABSPATH' ) || exit;
+
+// Register Custom Post Type for Testimonials
 function simple_testimonials() {
 
 	$labels = array(

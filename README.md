@@ -1,7 +1,12 @@
 # Simple Testimonials
-[![Build Status](https://travis-ci.org/factor1/simple-testimonials.svg?branch=master)](https://travis-ci.org/factor1/simple-testimonials)
-
 A simple & straight forward WordPress plugin that allows you to create testimonials with citations and categories.
+
+## Requirements
+- [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/pro/) must be installed and active. ACF is no longer bundled with this plugin.
+- If ACF PRO is missing, the plugin won't activate. If ACF PRO is deactivated later, this plugin stops loading and shows an admin notice until ACF PRO is active again.
+
+## Build
+`npm run build` creates `dist/simple-testimonials-by-factor1.zip` (requires `zip`).
 
 ## Usage
 To keep this plugin as flexible as possible, it outputs no styles or HTML structure

@@ -1,10 +1,10 @@
 {
   "name": "simple-testimonials",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A simple & straight forward WordPress plugin that allows you to create testimonials with citations and categories.",
   "main": "simple-testimonials.php",
   "scripts": {
-    "test": "gulp"
+    "build": "rm -f dist/simple-testimonials-by-factor1.zip && cd src && zip -rq ../dist/simple-testimonials-by-factor1.zip simple-testimonials-by-factor1 -x '*.DS_Store'"
   },
   "repository": {
     "type": "git",
@@ -19,9 +19,5 @@
   "bugs": {
     "url": "https://github.com/factor1/simple-testimonials/issues"
   },
-  "homepage": "https://github.com/factor1/simple-testimonials#readme",
-  "dependencies": {
-    "gulp": "^3.9.1",
-    "gulp-zip": "^4.1.0"
-  }
+  "homepage": "https://github.com/factor1/simple-testimonials#readme"
 }
